@@ -7,8 +7,9 @@ from xml.sax.saxutils import escape
 USER = os.environ.get("USERNAME", "tr3x-19")
 OUT = Path(__file__).resolve().parent.parent / "assets" / "generated"
 OUT.mkdir(parents=True, exist_ok=True)
-BG, LINE, INK, PINK, BLUE, PAPER, TEAL = "#0B1028", "#2A3470", "#1B2350", "#EC8DB5", "#A9C4F5", "#FBF7F2", "#3FC1B0"
-MONO = "'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
+# Japanese theme: washi paper card, aizome indigo lines, shu (vermilion) accents, sumi ink text
+BG, LINE, INK, PINK, BLUE, PAPER, TEAL = "#F3ECDD", "#1D2B4F", "#D9CDB1", "#C8372D", "#34508C", "#1E1B18", "#7A8F5A"
+MONO = "'Yu Mincho','YuMincho','Hiragino Mincho ProN','Shippori Mincho','Noto Serif JP','Noto Serif CJK JP','MS PMincho','Times New Roman',serif"
 
 def gql(query, **vars):
     req = urllib.request.Request("https://api.github.com/graphql", json.dumps({"query": query, "variables": vars}).encode(),
@@ -40,8 +41,8 @@ stats = [
 def frame(w, h, title, body):
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">'
             f'<style>text{{font-family:{MONO}}}.f{{opacity:0;animation:f .5s ease forwards}}@keyframes f{{to{{opacity:1}}}}</style>'
-            f'<rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="14" fill="{BG}" stroke="{LINE}"/>'
-            f'<text x="24" y="38" font-size="17" font-weight="700" fill="{PINK}">{escape(title)}</text>{body}</svg>')
+            f'<rect x="1" y="1" width="{w-2}" height="{h-2}" rx="10" fill="{BG}" stroke="{LINE}" stroke-width="1.5"/><rect x="7" y="7" width="{w-14}" height="{h-14}" rx="6" fill="none" stroke="{LINE}" stroke-opacity=".3"/>'
+            f'<text x="26" y="40" font-size="19" font-weight="700" fill="{LINE}">{escape(title)}</text>{body}</svg>')
 
 # stats card
 body = ""
@@ -50,7 +51,7 @@ for i, (k, v) in enumerate(stats):
     body += (f'<g class="f" style="animation-delay:{i*.12:.2f}s"><rect x="24" y="{y-10}" width="8" height="8" fill="{[PINK,BLUE,TEAL][i%3]}"/>'
              f'<text x="42" y="{y}" font-size="14" fill="{BLUE}">{k}</text>'
              f'<text x="426" y="{y}" text-anchor="end" font-size="15" font-weight="700" fill="{PAPER}">{v:,}</text></g>')
-(OUT / "stats.svg").write_text(frame(450, 270, "Trex's GitHub stats", body))
+(OUT / "stats.svg").write_text(frame(450, 270, "Trex's GitHub stats  ·  統計", body), encoding="utf-8")
 
 # top languages (by bytes across own repos)
 langs = {}
@@ -67,7 +68,7 @@ for i, (n, (sz, col)) in enumerate(top):
     cx, cy = 24 + (i % 2) * 210, 100 + (i // 2) * 28
     body += (f'<g class="f" style="animation-delay:{i*.1:.2f}s"><circle cx="{cx+5}" cy="{cy-5}" r="5" fill="{col}"/>'
              f'<text x="{cx+16}" y="{cy}" font-size="13" fill="{PAPER}">{escape(n)} <tspan fill="{BLUE}">{100*sz/total:.1f}%</tspan></text></g>')
-(OUT / "langs.svg").write_text(frame(450, 270, "Most used languages", body))
+(OUT / "langs.svg").write_text(frame(450, 270, "Most used languages  ·  言語", body), encoding="utf-8")
 
 # activity graph, last 31 days
 days = [d_ for w in cc["contributionCalendar"]["weeks"] for d_ in w["contributionDays"]][-31:]
@@ -85,5 +86,5 @@ for i, ((a, b), x) in enumerate(zip(pts, days)):
     body += f'<circle cx="{a:.1f}" cy="{b:.1f}" r="3.5" fill="{PAPER}"><title>{x["date"]}: {x["contributionCount"]}</title></circle>'
     if i % 3 == 0:
         body += f'<text x="{a:.1f}" y="{H-B+22}" text-anchor="middle" font-size="11" fill="{BLUE}">{x["date"][8:]}</text>'
-(OUT / "activity.svg").write_text(frame(W, H, "Contributions over the last 31 days", body))
+(OUT / "activity.svg").write_text(frame(W, H, "Contributions, last 31 days  ·  活動", body), encoding="utf-8")
 print("ok", stats, [n for n, _ in top])
