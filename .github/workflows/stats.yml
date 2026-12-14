@@ -12,6 +12,11 @@ on:
 permissions:
   contents: write
 
+# Stats and 3D both commit to main; run them one at a time so pushes never collide.
+concurrency:
+  group: profile-commits
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
