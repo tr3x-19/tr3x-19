@@ -1,6 +1,6 @@
 """Generates the animated SVGs in assets/. Run: python3 scripts/build_svgs.py
 
-Palette comes from viraldhoka.vercel.app: navy ink, pastel blues and pinks.
+Palette: navy ink, pastel blues and pinks.
 Everything is plain SVG with SMIL / CSS animation, so it plays inside a GitHub README.
 """
 import random
@@ -35,6 +35,9 @@ FONT = {
     "H": ["10001", "10001", "10001", "11111", "10001", "10001", "10001"],
     "O": ["01110", "10001", "10001", "10001", "10001", "10001", "01110"],
     "K": ["10001", "10010", "10100", "11000", "10100", "10010", "10001"],
+    "T": ["11111", "00100", "00100", "00100", "00100", "00100", "00100"],
+    "E": ["11111", "10000", "10000", "11110", "10000", "10000", "11111"],
+    "X": ["10001", "10001", "01010", "00100", "01010", "10001", "10001"],
     " ": ["00000"] * 7,
 }
 
@@ -104,7 +107,7 @@ def write(name, svg):
 # ---------------------------------------------------------------- hero
 def hero():
     W, H = 1280, 420
-    parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Viral Dhoka: making the web feel alive">']
+    parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Trex: GitHub profile">']
     parts.append(f"""<defs>
 <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
  <stop offset="0" stop-color="{NAVY_0}"/><stop offset=".55" stop-color="{NAVY}"/><stop offset="1" stop-color="#3B2B5E"/>
@@ -160,7 +163,7 @@ def hero():
     parts.append(f'<text class="sub" x="{W/2}" y="92" text-anchor="middle" font-family="{MONO}" font-size="16" letter-spacing="6" fill="{BLUE_L}">HELLO, WORLD. I\'M</text>')
     # pixel name
     px = 11
-    rects, tw, th = pixel_text("VIRAL DHOKA", px)
+    rects, tw, th = pixel_text("TREX", px)
     x0, y0 = (W - tw) / 2, 120
     rows = {}
     for (x, y) in rects:
@@ -173,9 +176,9 @@ def hero():
             f'<rect x="{x}" y="{y}" width="{px - 1}" height="{px - 1}" fill="url(#ink)"/>' for x in xs) + "</g>")
     parts.append("</g>")
     # subtitle + cursor
-    sub = "creative frontend  ·  full stack  ·  AI / ML"
+    sub = "[ your tagline here ]"
     parts.append(f'<text class="sub" style="animation-delay:1s" x="{W/2}" y="252" text-anchor="middle" font-family="{MONO}" font-size="22" fill="{PAPER}">{escape(sub)}<tspan class="cur" fill="{PINK}">_</tspan></text>')
-    parts.append(f'<text class="sub" style="animation-delay:1.4s" x="{W/2}" y="288" text-anchor="middle" font-family="{MONO}" font-size="15" letter-spacing="2" fill="{BLUE_L}">CSE @ VIT PUNE  ·  2x HACKATHON PODIUMS  ·  OPEN TO INTERNSHIPS</text>')
+    parts.append(f'<text class="sub" style="animation-delay:1.4s" x="{W/2}" y="288" text-anchor="middle" font-family="{MONO}" font-size="15" letter-spacing="2" fill="{BLUE_L}">[ WHAT YOU STUDY OR DO ]  ·  [ WHAT YOU\'RE LOOKING FOR ]</text>')
 
     # ground + walking Mor
     parts.append(f'<rect x="0" y="{H - 28}" width="{W}" height="28" fill="{NAVY_0}" opacity=".7"/>')
@@ -189,8 +192,8 @@ def hero():
     parts.append(f'<g><g>{body}<g class="legA">{la}</g><g class="legB">{lb}</g>'
                  f'<animateTransform attributeName="transform" type="translate" values="0,0;0,-3;0,0" dur=".5s" repeatCount="indefinite"/></g>'
                  f'<animateTransform attributeName="transform" type="translate" values="-80,{H - 28 - mor_h};{W + 20},{H - 28 - mor_h}" dur="18s" repeatCount="indefinite"/></g>')
-    parts.append(f'<text x="{W - 24}" y="{H - 9}" text-anchor="end" font-family="{MONO}" font-size="11" fill="{BLUE_L}" opacity=".7">pune · 18.52°N 73.86°E</text>')
-    parts.append(f'<text x="24" y="{H - 9}" font-family="{MONO}" font-size="11" fill="{PINK_L}" opacity=".7">mor is walking →</text>')
+    parts.append(f'<text x="{W - 24}" y="{H - 9}" text-anchor="end" font-family="{MONO}" font-size="11" fill="{BLUE_L}" opacity=".7">[ city, country ]</text>')
+    parts.append(f'<text x="24" y="{H - 9}" font-family="{MONO}" font-size="11" fill="{PINK_L}" opacity=".7">walking →</text>')
     parts.append("</g></svg>")
     write("hero.svg", "".join(parts))
 
@@ -206,27 +209,24 @@ def neofetch():
         r"    (@)  /||  (@)",
         r"        /_||",
         r"          ||",
-        r"         _/\_   mor",
+        r"         _/\_",
     ]
     art_cols = [TEAL, BLUE_L, PINK, BLUE_L, TEAL, BLUE, BLUE, GOLD]
     info = [
-        ("viral", "@vitpune", None),
+        ("trex", "@tr3x-19", None),
         ("-----------------", None, None),
-        ("Name", "Viral Dhoka", None),
-        ("Studying", "B.Tech Computer Engg, VIT Pune (2025-29)", None),
-        ("Location", "Pune, Maharashtra, India", None),
-        ("Role", "Creative Frontend · Full Stack · AI/ML", None),
-        ("Status", "open to internships", "ok"),
-        ("Languages", "TypeScript, JavaScript, Python, Dart, Kotlin", None),
-        ("Frameworks", "React, Next.js, Node, Express, FastAPI, Flutter", None),
-        ("Motion & 3D", "GSAP, Framer Motion, Three.js, WebGL", None),
-        ("Data", "PostgreSQL, Supabase, MongoDB, Firebase", None),
-        ("AI / ML", "Gemini, Claude API, scikit-learn, YOLO", None),
-        ("Wins", "Incubex '26 (2nd) · CODEAMBLE 2026 (3rd)", None),
-        ("Research", "SIH 2026 x2 · biometrics · fraud ML", None),
-        ("Uptime", "31 repos · 39 Vercel deploys · 16 live", None),
+        ("Name", "Trex", None),
+        ("Studying", "[ school / course / year ]", None),
+        ("Location", "[ city, country ]", None),
+        ("Role", "[ your role or focus ]", None),
+        ("Status", "[ open to ... ]", "ok"),
+        ("Languages", "[ add your languages ]", None),
+        ("Frameworks", "[ add your frameworks ]", None),
+        ("Tools", "[ add your tools ]", None),
+        ("Data", "[ add your databases ]", None),
+        ("Interests", "[ add your interests ]", None),
     ]
-    p = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="neofetch-style card about Viral Dhoka">']
+    p = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="neofetch-style card about Trex">']
     p.append(f"""<style>
 .l{{opacity:0;animation:in .35s ease forwards}}
 @keyframes in{{from{{opacity:0;transform:translateX(-8px)}}to{{opacity:1;transform:none}}}}
@@ -242,11 +242,11 @@ text{{font-family:{MONO}}}
 <rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="16" fill="none" stroke="{NAVY_2}"/>
 <rect width="{W}" height="38" rx="16" fill="{NAVY}"/><rect y="22" width="{W}" height="16" fill="{NAVY}"/>
 <circle cx="24" cy="19" r="6" fill="#FF5F57"/><circle cx="44" cy="19" r="6" fill="#FEBC2E"/><circle cx="64" cy="19" r="6" fill="#28C840"/>
-<text x="{W/2}" y="24" text-anchor="middle" font-size="13" fill="{BLUE_L}">viral@pune: ~</text>
+<text x="{W/2}" y="24" text-anchor="middle" font-size="13" fill="{BLUE_L}">trex@github: ~</text>
 <text x="28" y="72" font-size="15" fill="{TEAL}">➜ <tspan fill="{BLUE_L}">~</tspan> <tspan fill="{PAPER}">neofetch</tspan></text>
 <rect x="118" y="58" width="110" height="20" fill="{NAVY_0}"><animate attributeName="x" from="118" to="228" dur="1s" fill="freeze" calcMode="discrete" values="118;130;142;154;166;178;190;202;214;228"/></rect>""")
     delay = 1.1
-    rects, _, _ = pixel_text("VD", 13)
+    rects, _, _ = pixel_text("TX", 13)
     p.append(f'<defs><linearGradient id="vd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{PINK_L}"/><stop offset="1" stop-color="{BLUE}"/></linearGradient></defs>')
     p.append(f'<g class="l" style="animation-delay:{delay:.2f}s"><g transform="translate(54,98)" opacity=".4">' + "".join(f'<rect x="{x}" y="{y}" width="13" height="13" fill="{PINK}"/>' for x, y in rects) + '</g>')
     p.append('<g transform="translate(48,92)">' + "".join(f'<rect x="{x}" y="{y}" width="12" height="12" fill="url(#vd)"/>' for x, y in rects) + '</g></g>')
@@ -276,87 +276,15 @@ text{{font-family:{MONO}}}
     write("neofetch.svg", "".join(p))
 
 
-# ---------------------------------------------------------------- hackathon wins
-def wins():
-    W, H = 1000, 300
-    cards = [
-        ("FIRST RUNNER-UP", "Incubex '26", "MIT World Peace University, Pune", "Patient-Tap · encrypted NFC medical ID", "2nd", {"X": "#D9DEE8", "D": "#8A93A8"}),
-        ("SECOND RUNNER-UP", "CODEAMBLE 2026", "National 24h hackathon, Navi Mumbai", "3rd of 250+ teams · first offline hack", "3rd", {"X": "#E0975A", "D": "#9A5B2E"}),
-    ]
-    p = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Hackathon wins: First Runner-Up at Incubex 26, Second Runner-Up at CODEAMBLE 2026">']
-    p.append(f"""<defs><linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
-<stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
-<style>text{{font-family:{MONO}}}
-.card{{opacity:0;animation:up .7s cubic-bezier(.2,.9,.3,1.2) forwards}}
-@keyframes up{{from{{opacity:0;transform:translateY(20px)}}to{{opacity:1;transform:none}}}}
-.bob{{animation:bob 2.4s ease-in-out infinite}}
-@keyframes bob{{0%,100%{{transform:translateY(0)}}50%{{transform:translateY(-6px)}}}}
-.spark{{animation:sp 1.8s ease-in-out infinite}}
-@keyframes sp{{0%,100%{{opacity:0}}50%{{opacity:1}}}}
-</style>""")
-    for i, (title, event, host, proj, rank, col) in enumerate(cards):
-        cx = 10 + i * 495
-        p.append(f'<g class="card" style="animation-delay:{i*0.25}s"><g transform="translate({cx},10)">')
-        p.append(f'<rect width="485" height="280" rx="18" fill="{NAVY_0}" stroke="{NAVY_2}"/>')
-        p.append(f'<clipPath id="c{i}"><rect width="485" height="280" rx="18"/></clipPath><rect clip-path="url(#c{i})" width="485" height="6" fill="{PINK if i == 0 else BLUE}"/>')
-        p.append(f'<g transform="translate(36,70)"><g class="bob" style="animation-delay:{i*0.6}s">{sprite(TROPHY, col, 8)}'
-                 f'<rect x="-40" y="0" width="30" height="96" fill="url(#shine)" transform="skewX(-20)"><animate attributeName="x" values="-60;140;140" keyTimes="0;.4;1" dur="3s" repeatCount="indefinite" begin="{i}s"/></rect></g>')
-        for sx, sy, dl in [(-12, -10, 0), (100, 6, .6), (88, -22, 1.1)]:
-            p.append(f'<g class="spark" style="animation-delay:{dl + i*0.3}s" transform="translate({sx},{sy})"><rect x="4" y="0" width="4" height="12" fill="{GOLD}"/><rect x="0" y="4" width="12" height="4" fill="{GOLD}"/></g>')
-        p.append(f'<text x="48" y="140" text-anchor="middle" font-size="22" font-weight="800" fill="{PAPER}">{rank}</text></g>')
-        tx = 175
-        p.append(f'<text x="{tx}" y="64" font-size="13" letter-spacing="3" fill="{PINK_L if i == 0 else BLUE_L}">{title}</text>')
-        p.append(f'<text x="{tx}" y="104" font-size="30" font-weight="800" fill="{PAPER}">{escape(event)}</text>')
-        p.append(f'<text x="{tx}" y="136" font-size="13" fill="{BLUE_L}">{escape(host)}</text>')
-        p.append(f'<line x1="{tx}" y1="160" x2="455" y2="160" stroke="{NAVY_2}" stroke-dasharray="4 4"/>')
-        words = proj.split(" · ")
-        for j, w in enumerate(words):
-            p.append(f'<text x="{tx}" y="{190 + j*24}" font-size="14" fill="{PAPER}"><tspan fill="{PINK}">▸ </tspan>{escape(w)}</text>')
-        p.append(f'<text x="{tx}" y="254" font-size="11" fill="{BLUE_L}" opacity=".7">team Vishwakarma gng</text>')
-        p.append("</g></g>")
-    p.append("</svg>")
-    write("wins.svg", "".join(p))
-
-
-# ---------------------------------------------------------------- CESAC impact
-def impact():
-    W, H = 1000, 230
-    stats = [("2,400+", "students registered", 0.55), ("11,000+", "records submitted", 0.8), ("2,00,000+", "page views", 1.0)]
-    p = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="CESAC at cesac.in: 2,400+ students, 11,000+ records, 2,00,000+ page views">']
-    p.append(f"""<style>text{{font-family:{MONO}}}
-.n{{opacity:0;animation:pop .6s cubic-bezier(.2,.9,.3,1.4) forwards}}
-@keyframes pop{{from{{opacity:0;transform:scale(.6)}}to{{opacity:1;transform:none}}}}
-.live{{animation:pulse 1.4s ease-in-out infinite}}
-@keyframes pulse{{0%,100%{{opacity:1}}50%{{opacity:.2}}}}
-</style>
-<rect width="{W}" height="{H}" rx="18" fill="{NAVY_0}" stroke="{NAVY_2}"/>
-<circle class="live" cx="34" cy="38" r="6" fill="#4ADE80"/>
-<text x="50" y="43" font-size="13" letter-spacing="3" fill="#4ADE80">LIVE AT CESAC.IN</text>
-<text x="{W-30}" y="43" text-anchor="end" font-size="13" fill="{BLUE_L}">frontend + backend + database, built by me</text>""")
-    for i, (num, label, frac) in enumerate(stats):
-        x = 30 + i * 320
-        p.append(f'<g transform="translate({x},0)">')
-        p.append(f'<text class="n" style="animation-delay:{0.3 + i*0.3}s;transform-origin:{0}px 110px" x="0" y="116" font-size="44" font-weight="800" fill="{[PINK_L, BLUE_L, PAPER][i]}">{num}</text>')
-        p.append(f'<text x="0" y="146" font-size="14" fill="{BLUE_L}">{label}</text>')
-        p.append(f'<rect x="0" y="170" width="280" height="12" rx="6" fill="{NAVY}"/>')
-        p.append(f'<rect x="0" y="170" width="0" height="12" rx="6" fill="{[PINK, BLUE, TEAL][i]}"><animate attributeName="width" from="0" to="{int(280*frac)}" dur="1.6s" begin="{0.3 + i*0.3}s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect>')
-        p.append("</g>")
-    p.append(f'<text x="30" y="212" font-size="11" fill="{BLUE_L}" opacity=".6">Computer Engineering Student Activities Committee, VIT Pune · one record of every student achievement</text>')
-    p.append("</svg>")
-    write("impact.svg", "".join(p))
-
-
 # ---------------------------------------------------------------- section headers
 def headers():
     items = [
         ("whoami", "01", "about me"),
-        ("now", "02", "what I'm looking for"),
-        ("wins", "03", "hackathon podiums"),
-        ("impact", "04", "shipped to real users"),
-        ("projects", "05", "selected work"),
-        ("stack", "06", "what I build with"),
-        ("stats", "07", "github, by the numbers"),
-        ("contact", "08", "say hello"),
+        ("now", "02", "what I'm up to"),
+        ("projects", "03", "selected work"),
+        ("stack", "04", "what I build with"),
+        ("stats", "05", "github, by the numbers"),
+        ("contact", "06", "say hello"),
     ]
     for slug, num, label in items:
         W, H = 1000, 64
@@ -378,6 +306,4 @@ def headers():
 if __name__ == "__main__":
     hero()
     neofetch()
-    wins()
-    impact()
     headers()

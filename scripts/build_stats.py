@@ -50,7 +50,7 @@ for i, (k, v) in enumerate(stats):
     body += (f'<g class="f" style="animation-delay:{i*.12:.2f}s"><rect x="24" y="{y-10}" width="8" height="8" fill="{[PINK,BLUE,TEAL][i%3]}"/>'
              f'<text x="42" y="{y}" font-size="14" fill="{BLUE}">{k}</text>'
              f'<text x="426" y="{y}" text-anchor="end" font-size="15" font-weight="700" fill="{PAPER}">{v:,}</text></g>')
-(OUT / "stats.svg").write_text(frame(450, 270, "Viral's GitHub stats", body))
+(OUT / "stats.svg").write_text(frame(450, 270, "Trex's GitHub stats", body))
 
 # top languages (by bytes across own repos)
 langs = {}

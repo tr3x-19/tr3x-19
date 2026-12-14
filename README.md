@@ -1,19 +1,17 @@
 <div align="center">
 
-<a href="https://viraldhoka.vercel.app"><img src="assets/hero.svg" alt="Viral Dhoka: creative frontend, full stack, AI/ML. CSE at VIT Pune, open to internships" width="100%"/></a>
-
-<a href="https://viraldhoka.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=EC8DB5&center=true&vCenter=true&width=820&lines=Making+the+web+feel+alive+%E2%9C%A8;Creative+frontends+that+move+(GSAP+%2B+WebGL);Full+stack+systems+that+hold+up;Models+with+a+job+to+do;2x+hackathon+podiums+%F0%9F%8F%86;Looking+for+internships+%E2%80%94+let's+talk!" alt="Typing: making the web feel alive"/></a>
+<img src="assets/hero.svg" alt="Trex: GitHub profile" width="100%"/>
 
 <br/>
 
-<a href="https://viraldhoka.vercel.app"><img src="https://img.shields.io/badge/Portfolio-viraldhoka.vercel.app-EC8DB5?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1B2350" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/viral-dhoka-1aa3b4318/"><img src="https://img.shields.io/badge/LinkedIn-Viral_Dhoka-6B95E8?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1B2350" alt="LinkedIn"/></a>
-<a href="mailto:viralnotviral@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-A9C4F5?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1B2350" alt="Email"/></a>
-<a href="https://www.instagram.com/viraldrafts/"><img src="https://img.shields.io/badge/Instagram-@viraldrafts-F6BFD5?style=for-the-badge&logo=instagram&logoColor=white&labelColor=1B2350" alt="Instagram"/></a>
-<a href="https://github.com/tr3x-19?tab=repositories"><img src="https://img.shields.io/badge/GitHub-31_repos-FBF7F2?style=for-the-badge&logo=github&logoColor=white&labelColor=1B2350" alt="GitHub repositories"/></a>
+<!-- TODO: add your links. Replace the placeholder hrefs, or delete a badge you don't want. -->
+<a href="https://github.com/tr3x-19?tab=repositories"><img src="https://img.shields.io/badge/GitHub-tr3x--19-FBF7F2?style=for-the-badge&logo=github&logoColor=white&labelColor=1B2350" alt="GitHub"/></a>
+<a href="#say-hello"><img src="https://img.shields.io/badge/Portfolio-coming_soon-EC8DB5?style=for-the-badge&labelColor=1B2350" alt="Portfolio coming soon"/></a>
+<a href="#say-hello"><img src="https://img.shields.io/badge/LinkedIn-add_yours-6B95E8?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1B2350" alt="LinkedIn placeholder"/></a>
+<a href="#say-hello"><img src="https://img.shields.io/badge/Email-add_yours-A9C4F5?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1B2350" alt="Email placeholder"/></a>
 
-<img src="https://img.shields.io/badge/STATUS-OPEN_TO_INTERNSHIPS-4ADE80?style=flat-square&labelColor=0B1028" alt="Open to internships"/>
-<img src="https://img.shields.io/badge/BASED_IN-PUNE,_INDIA-EC8DB5?style=flat-square&labelColor=0B1028" alt="Pune, India"/>
+<img src="https://img.shields.io/badge/STATUS-[_ADD_YOURS_]-4ADE80?style=flat-square&labelColor=0B1028" alt="Status placeholder"/>
+<img src="https://img.shields.io/badge/BASED_IN-[_CITY,_COUNTRY_]-EC8DB5?style=flat-square&labelColor=0B1028" alt="Location placeholder"/>
 <img src="https://komarev.com/ghpvc/?username=tr3x-19&label=PROFILE+VIEWS&color=6B95E8&style=flat-square&labelColor=0B1028" alt="Profile views"/>
 
 </div>
@@ -23,117 +21,65 @@
 <img src="assets/h-whoami.svg" alt="01 · about me" width="100%"/>
 
 <div align="center">
-<img src="assets/neofetch.svg" alt="neofetch: Viral Dhoka, B.Tech Computer Engineering at VIT Pune (2025-29), creative frontend, full stack and AI/ML, open to internships" width="100%"/>
+<img src="assets/neofetch.svg" alt="neofetch card for Trex" width="100%"/>
 </div>
 
-I'm **Viral**, a second-year Computer Engineering student at **Vishwakarma Institute of Technology, Pune**, and I care about how software *feels*. Most days that means **creative frontends** (React, Next.js, GSAP, hand-written WebGL). Other days it means the **backend** and the **models** that make them worth using.
+Hi, I'm **Trex**. <!-- TODO: write 2-3 sentences about who you are and what you like building. -->
+**[ Add a short intro here. ]**
 
-<img src="assets/h-now.svg" alt="02 · what I'm looking for" width="100%"/>
+<img src="assets/h-now.svg" alt="02 · what I'm up to" width="100%"/>
 
-> [!TIP]
-> **🟢 I'm looking for internships** in **frontend / creative engineering**, **full stack**, or **applied AI/ML**: remote, or on-site in Pune.
-> I ship fast, I care about polish, and I have real users in production.
-> **[📬 Email me](mailto:viralnotviral@gmail.com)** · **[💼 LinkedIn](https://www.linkedin.com/in/viral-dhoka-1aa3b4318/)** · **[🌐 Portfolio](https://viraldhoka.vercel.app)**
+<!-- TODO: replace these with what you're actually doing. -->
+- 🔭 Currently working on **[ your current project ]**
+- 🌱 Learning **[ what you're learning ]**
+- 🎯 Next up: **[ your next goal ]**
 
-- 🔭 Just built **[Puneri Saarthi](https://github.com/viralala/puneri-saarthi)**, a Marathi-first camera-and-voice commute copilot for Pune Metro, for GDG Pune's *Build with Gemini: Pune Metro Edition*
-- 🛡️ Working on **[Sigil](https://github.com/viralala/sigil)**: verify degrees and resumes by signature, not by phone call
-- 🌱 Going deeper into WebGL shaders, Postgres row-level security and adversarial ML
-- 🎯 Next: more hackathons, more real users, more things that feel alive
+<img src="assets/h-projects.svg" alt="03 · selected work" width="100%"/>
 
-<img src="assets/h-wins.svg" alt="03 · hackathon podiums" width="100%"/>
-
-<div align="center">
-<img src="assets/wins.svg" alt="First Runner-Up at Incubex 26 (MIT-WPU, Pune) and Second Runner-Up at CODEAMBLE 2026 (3rd of 250+ teams)" width="100%"/>
-</div>
-
-<img src="assets/h-impact.svg" alt="04 · shipped to real users" width="100%"/>
-
-<div align="center">
-<a href="https://www.cesac.in"><img src="assets/impact.svg" alt="CESAC, live at cesac.in: 2,400+ students registered, 11,000+ records submitted, 2,00,000+ page views" width="100%"/></a>
-</div>
-
-**[CESAC](https://www.cesac.in)** is the platform for VIT Pune's Computer Engineering Student Activities Committee. Students submit certifications, events, competitions, internships, patents and publications, and faculty verify them. **I built the frontend, the backend and the database.**
-
-<img src="assets/h-projects.svg" alt="05 · selected work" width="100%"/>
-
+<!-- TODO: add up to four projects. Copy one <td> block per project. -->
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🩺 [Patient-Tap](https://www.patient-tap.shop)
-*An encrypted medical ID on your wrist.* Offline NFC emergency identity that any first responder can read in seconds with no signal. **🏆 Two podiums.**
+### 🧱 [Project name](https://github.com/tr3x-19)
+*[ One-line pitch. ]* [ A sentence on what it does. ]
 
-`Flutter` `Dart` `TypeScript` `Supabase` `Razorpay`
-<br/>[🌐 Live](https://www.patient-tap.shop) · [💻 Code](https://github.com/viralala/Patient-Tap)
-
-</td>
-<td width="50%" valign="top">
-
-### 🧩 [Riddle Me This](https://repotemp-taupe.vercel.app) ⭐ 14
-*Three packs. Three lives. One chance.* NLP answer matching, Firebase leaderboards and an AI riddle generator.
-
-`Python` `Flask` `Firebase` `NLP`
-<br/>[🌐 Live](https://repotemp-taupe.vercel.app) · [💻 Code](https://github.com/viralala/riddlesfortana)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🗣️ [Saṃvāda](https://samvada-ten.vercel.app)
-*Learn a language by speaking it.* Ten conversation-first courses, from Sanskrit to French, each with its own script, palette and type.
-
-`Next.js 14` `Tailwind` `Framer Motion`
-<br/>[🌐 Live](https://samvada-ten.vercel.app) · [💻 Code](https://github.com/viralala/Samvada)
+`Tech` `Tech` `Tech`
+<br/>[💻 Code](https://github.com/tr3x-19)
 
 </td>
 <td width="50%" valign="top">
 
-### 🧚 [Taral](https://taral-beta.vercel.app)
-*Prove you are human. Make it fun.* CAPTCHA reimagined as a narrated fairytale: 13 challenge types, a humanity score and a live leaderboard.
+### 🧱 [Project name](https://github.com/tr3x-19)
+*[ One-line pitch. ]* [ A sentence on what it does. ]
 
-`Next.js 15` `Supabase` `ElevenLabs`
-<br/>[🌐 Live](https://taral-beta.vercel.app) · [💻 Code](https://github.com/viralala/Taral)
+`Tech` `Tech` `Tech`
+<br/>[💻 Code](https://github.com/tr3x-19)
 
 </td>
 </tr>
 </table>
 
-<img src="assets/h-stack.svg" alt="06 · what I build with" width="100%"/>
+<img src="assets/h-stack.svg" alt="04 · what I build with" width="100%"/>
 
+<!-- TODO: keep what you use, delete the rest. Icon names: https://github.com/tandpfun/skill-icons#icons-list -->
 <div align="center">
 
 **Languages**<br/>
-<img src="https://skillicons.dev/icons?i=ts,js,py,kotlin,dart,html,css&theme=dark" alt="TypeScript, JavaScript, Python, Kotlin, Dart, HTML, CSS"/>
+<img src="https://skillicons.dev/icons?i=ts,js,py,html,css&theme=dark" alt="Languages"/>
 
 **Frameworks**<br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,flask,flutter,tailwind,vite&theme=dark" alt="React, Next.js, Node.js, Express, FastAPI, Flask, Flutter, Tailwind, Vite"/>
-
-**Motion, 3D and creative**<br/>
-<img src="https://skillicons.dev/icons?i=threejs,figma&theme=dark" alt="Three.js, Figma"/>
-<img src="https://img.shields.io/badge/GSAP-0B1028?style=for-the-badge&logo=greensock&logoColor=88CE02" height="48" alt="GSAP"/>
-<img src="https://img.shields.io/badge/Framer_Motion-0B1028?style=for-the-badge&logo=framer&logoColor=white" height="48" alt="Framer Motion"/>
-<img src="https://img.shields.io/badge/WebGL-0B1028?style=for-the-badge&logo=webgl&logoColor=EC8DB5" height="48" alt="WebGL"/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind,vite&theme=dark" alt="Frameworks"/>
 
 **Databases and backend**<br/>
-<img src="https://skillicons.dev/icons?i=postgres,supabase,mongodb,firebase,mysql&theme=dark" alt="PostgreSQL, Supabase, MongoDB, Firebase, MySQL"/>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,firebase,supabase&theme=dark" alt="Databases"/>
 
-**AI / ML**<br/>
-<img src="https://skillicons.dev/icons?i=sklearn,tensorflow&theme=dark" alt="scikit-learn, TensorFlow"/>
-<img src="https://img.shields.io/badge/Gemini_API-0B1028?style=for-the-badge&logo=googlegemini&logoColor=8E75B2" height="48" alt="Gemini API"/>
-<img src="https://img.shields.io/badge/Claude_API-0B1028?style=for-the-badge&logo=claude&logoColor=D97757" height="48" alt="Claude API"/>
-<img src="https://img.shields.io/badge/pandas-0B1028?style=for-the-badge&logo=pandas&logoColor=white" height="48" alt="pandas"/>
-<img src="https://img.shields.io/badge/NumPy-0B1028?style=for-the-badge&logo=numpy&logoColor=4DABCF" height="48" alt="NumPy"/>
-<img src="https://img.shields.io/badge/MediaPipe-0B1028?style=for-the-badge&logo=mediapipe&logoColor=0097A7" height="48" alt="MediaPipe"/>
-
-**Cloud, DevOps and testing**<br/>
-<img src="https://skillicons.dev/icons?i=git,github,githubactions,vercel,gcp,gradle,arduino,jest,vscode,linux&theme=dark" alt="Git, GitHub, GitHub Actions, Vercel, Google Cloud, Gradle, Arduino, Jest, VS Code, Linux"/>
-<img src="https://img.shields.io/badge/Vitest-0B1028?style=for-the-badge&logo=vitest&logoColor=6E9F18" height="48" alt="Vitest"/>
-<img src="https://img.shields.io/badge/Playwright-0B1028?style=for-the-badge&logo=playwright&logoColor=2EAD33" height="48" alt="Playwright"/>
+**Tools**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,vercel,vscode,linux&theme=dark" alt="Tools"/>
 
 </div>
 
-<img src="assets/h-stats.svg" alt="07 · github, by the numbers" width="100%"/>
+<img src="assets/h-stats.svg" alt="05 · github, by the numbers" width="100%"/>
 
 <div align="center">
 
@@ -154,36 +100,18 @@ I'm **Viral**, a second-year Computer Engineering student at **Vishwakarma Insti
   <img alt="Snake game eating the contribution graph" src="https://raw.githubusercontent.com/tr3x-19/tr3x-19/output/github-snake-dark.svg"/>
 </picture>
 
-**GitHub achievements**<br/>
-<img src="https://img.shields.io/badge/Pull_Shark-x2-EC8DB5?style=for-the-badge&logo=github&labelColor=1B2350" alt="Pull Shark x2"/>
-<img src="https://img.shields.io/badge/Pair_Extraordinaire-%E2%9C%93-6B95E8?style=for-the-badge&logo=github&labelColor=1B2350" alt="Pair Extraordinaire"/>
-<img src="https://img.shields.io/badge/YOLO-%E2%9C%93-A9C4F5?style=for-the-badge&logo=github&labelColor=1B2350" alt="YOLO"/>
-<img src="https://img.shields.io/badge/GitHub-PRO-F6BFD5?style=for-the-badge&logo=github&labelColor=1B2350" alt="GitHub Pro"/>
-<img src="https://img.shields.io/badge/Vercel-39_projects-FBF7F2?style=for-the-badge&logo=vercel&labelColor=1B2350" alt="39 Vercel projects"/>
-
 </div>
 
-<img src="assets/h-contact.svg" alt="08 · say hello" width="100%"/>
+<img src="assets/h-contact.svg" alt="06 · say hello" width="100%"/>
 
 <div align="center">
 
-**Hiring an intern, building something fun, or need a hackathon teammate? My inbox is open.**
+**[ Add a line inviting people to reach you. ]**
 
-<a href="mailto:viralnotviral@gmail.com"><img src="https://img.shields.io/badge/✉️_viralnotviral@gmail.com-EC8DB5?style=for-the-badge&labelColor=1B2350" alt="Email"/></a>
-<a href="https://www.linkedin.com/in/viral-dhoka-1aa3b4318/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://viraldhoka.vercel.app"><img src="https://img.shields.io/badge/Visit_my_portfolio-1B2350?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="https://www.instagram.com/viraldrafts/"><img src="https://img.shields.io/badge/@viraldrafts-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-
-```
-        (@)  (@)  (@)
-      (@)  \  |  /  (@)        thanks for stopping by!
-    (@)---  \ | /  ---(@)      Mor says: "go build something that feels alive."
-      (@)    (o>    (@)
-        (@)  /||  (@)          — Viral, Pune 🇮🇳
-            /_||
-              ||
-             _/\_
-```
+<!-- TODO: swap in your real links, e.g. mailto:you@example.com -->
+<a href="https://github.com/tr3x-19"><img src="https://img.shields.io/badge/Email-add_yours-EC8DB5?style=for-the-badge&labelColor=1B2350" alt="Email placeholder"/></a>
+<a href="https://github.com/tr3x-19"><img src="https://img.shields.io/badge/LinkedIn-add_yours-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn placeholder"/></a>
+<a href="https://github.com/tr3x-19"><img src="https://img.shields.io/badge/Portfolio-coming_soon-1B2350?style=for-the-badge" alt="Portfolio coming soon"/></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B2350,50:6B95E8,100:EC8DB5&height=120&section=footer" width="100%" alt=""/>
 
